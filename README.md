@@ -5,9 +5,9 @@
 <p align="center"><strong>Close the editor. See what stayed behind.</strong><br>Local process and resource monitoring by project, not just by PID.</p>
 <p align="center"><img src="https://img.shields.io/badge/version-0.1.0_preview-94e6bd" alt="Preview version"> <img src="https://img.shields.io/badge/Windows-first-557da4" alt="Windows first"> <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></p>
 
-![Illustrated dashboard preview with example data](assets/preview.svg)
+![Animated interface walkthrough](assets/walkthrough.gif)
 
-*Illustrated preview based on the implemented UI. All numbers are example data, not a measured machine or screenshot.*
+*Interface walkthrough with sample data. [Static preview](assets/preview.svg).*
 
 ## Why Leftover?
 
