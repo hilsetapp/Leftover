@@ -12,13 +12,13 @@ try:
   errors=[];page.on("pageerror",lambda e: errors.append(str(e)))
   page.goto(url);page.locator("#projectCount").wait_for();page.wait_for_function("document.getElementById('projectCount').textContent==='3'")
   page.screenshot(path="assets/dashboard.png",full_page=True)
-  page.get_by_role("button",name="AI Assistant",exact=False).click()
-  assert page.locator("#detail tbody tr").count()==12
+  page.get_by_role("button",name="Website",exact=False).click()
+  assert page.locator("#detail tbody tr").count()==7
   page.screenshot(path="assets/processes.png",full_page=True)
-  page.locator("#lang").select_option("ru");assert page.locator("h1").inner_text()=="Что ещё работает?"
+  page.locator("#lang").select_option("ru");assert page.locator("h1").inner_text()=="Процессы"
   page.locator("#suspects").click();assert page.locator("#projects tr").count()==3
-  page.locator("#lang").select_option("es");assert page.locator("h1").inner_text()=="¿Qué sigue ejecutándose?"
-  page.locator("#lang").select_option("de");assert page.locator("h1").inner_text()=="Was läuft noch?"
+  page.locator("#lang").select_option("es");assert page.locator("h1").inner_text()=="Procesos"
+  page.locator("#lang").select_option("de");assert page.locator("h1").inner_text()=="Prozesse"
   assert not errors,errors
   browser.close()
  print("HTTP authorization and browser UI tests passed")
