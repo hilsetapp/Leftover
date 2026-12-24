@@ -4,7 +4,7 @@
 <h1 align="center">Leftover</h1>
 <p align="center"><strong>Закрыл редактор? Посмотри, что осталось работать.</strong><br>Локальный монитор процессов и ресурсов по проектам.</p>
 
-![Демонстрация Leftover](assets/walkthrough.gif)
+![Демонстрация Leftover](assets/workbench.gif)
 
 [Обзор](assets/dashboard.png) · [Процессы](assets/processes.png)
 

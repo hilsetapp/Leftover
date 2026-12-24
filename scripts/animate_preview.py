@@ -18,4 +18,4 @@ for i in range(1,5):
     frames.append(Image.blend(b,a,i/4));times.append(65)
 palette=frames[0].quantize(colors=128)
 frames=[f.quantize(palette=palette,dither=Image.Dither.NONE) for f in frames]
-frames[0].save(root/"assets/walkthrough.gif",save_all=True,append_images=frames[1:],duration=times,loop=0,optimize=True,disposal=1)
+frames[0].save(root/"assets/workbench.gif",save_all=True,append_images=frames[1:],duration=times,loop=0,optimize=True,disposal=1)

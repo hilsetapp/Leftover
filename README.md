@@ -5,7 +5,7 @@
 <p align="center"><strong>Close the editor. See what stayed behind.</strong><br>Local process and resource monitoring by project, not just by PID.</p>
 <p align="center"><img src="https://img.shields.io/badge/version-0.1.0_preview-94e6bd" alt="Preview version"> <img src="https://img.shields.io/badge/Windows-first-557da4" alt="Windows first"> <img src="https://github.com/hilsetapp/Leftover/actions/workflows/ci.yml/badge.svg" alt="CI"> <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></p>
 
-![Leftover demo](assets/walkthrough.gif)
+![Leftover demo](assets/workbench.gif)
 
 [Dashboard](assets/dashboard.png) · [Process details](assets/processes.png) · [Try demo mode](#try-it)
 
