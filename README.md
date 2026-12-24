@@ -3,11 +3,13 @@
 <p align="center"><img src="assets/logo.svg" width="120" alt="Leftover logo"></p>
 <h1 align="center">Leftover</h1>
 <p align="center"><strong>Close the editor. See what stayed behind.</strong><br>Local process and resource monitoring by project, not just by PID.</p>
-<p align="center"><img src="https://img.shields.io/badge/version-0.1.0_preview-94e6bd" alt="Preview version"> <img src="https://img.shields.io/badge/Windows-first-557da4" alt="Windows first"> <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1.0_preview-94e6bd" alt="Preview version"> <img src="https://img.shields.io/badge/Windows-first-557da4" alt="Windows first"> <img src="https://github.com/hilsetapp/Leftover/actions/workflows/ci.yml/badge.svg" alt="CI"> <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></p>
 
-![Animated interface walkthrough](assets/walkthrough.gif)
+![Leftover demo](assets/walkthrough.gif)
 
-*Interface walkthrough with sample data. [Static preview](assets/preview.svg).*
+[Dashboard](assets/dashboard.png) · [Process details](assets/processes.png) · [Try demo mode](#try-it)
+
+*Sample projects shown in demo mode.*
 
 ## Why Leftover?
 
@@ -22,7 +24,7 @@ An editor closes, but a development server, Python worker or coding agent may st
 
 ## Try it
 
-Python 3.11+ is required. Windows is the intended platform; the collector and HTTP API have been smoke-tested in Linux. Windows tray and real Windows process attribution still require validation.
+Python 3.11+ · Windows-first · run from source.
 
 ```powershell
 git clone https://github.com/hilsetapp/Leftover.git
@@ -55,8 +57,8 @@ node --check leftover/static/app.js
 
 For browser UI smoke tests, install Playwright and its Chromium binary, then run `python tests/browser_smoke.py` from the repository root. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Status
+## Feedback
 
-Early preview. The process collector, history and local API have automated checks; the Windows release and real-device UI acceptance are not yet verified. No executable installer is published yet. Feedback and reproducible process-tree examples are welcome (redact usernames and paths).
+Have a process Leftover missed? Open an issue with the operating system and a minimal example. Redact personal paths before sharing.
 
 [MIT](LICENSE). If Leftover helps you find a forgotten process, a star helps others discover it.
