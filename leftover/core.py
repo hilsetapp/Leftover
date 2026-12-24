@@ -1,7 +1,7 @@
 """Read-only process discovery and conservative, explicit termination."""
 from dataclasses import dataclass, asdict
 from pathlib import Path
-import os, time, sqlite3
+import os, time, sqlite3, re
 from collections import defaultdict, deque
 import psutil
 
@@ -10,7 +10,8 @@ TOOLS = {"node", "python", "python3", "pythonw", "npm", "npx", "pnpm", "yarn",
          "com.docker.backend", "docker-compose", "vite", "uv", "uvicorn"}
 MARKERS = (".git", "package.json", "pyproject.toml", "Cargo.toml", "go.mod", "compose.yaml", "docker-compose.yml")
 def norm(name):
-    return name.lower().removesuffix(".exe")
+    value = name.lower().removesuffix(".exe")
+    return "python" if re.fullmatch(r"pythonw?\d+(?:\.\d+)*", value) else value
 def project_root(cwd, cache):
     if not cwd: return None
     if cwd in cache: return cache[cwd]
