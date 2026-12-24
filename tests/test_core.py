@@ -11,7 +11,7 @@ class GroupTests(unittest.TestCase):
             Path(d,"package.json").touch()
             a,b=row(10,2,"code.exe",d,99),row(11,10,"node.exe",None)
             old=group([a,b],[],"me",set(),{10,11})
-            self.assertEqual(b.project,d)
+            self.assertTrue(Path(b.project).samefile(d))
             after=row(11,0,"node.exe")
             rest=group([after],old,"me",set(),{11})
             self.assertTrue(rest[0].candidate)
